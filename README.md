@@ -14,7 +14,7 @@ To understand the basics of **Remote Method Invocation (RMI)** by building a sim
 | 6 | Aklilu G.kidan             | ugr/187844/16 |    1    |
 | 7 | Samuel Gebreslasie         | ugr/189955/16 |    2    |
 
-**Submitted to:** Hailemariam G/abher  
+**Submitted to:** Hailemariam G/abher 
 **Date of Submission:** 21/04/2026 G.C.
 
 ## 🎯 Features
@@ -89,7 +89,8 @@ Connection refused	Ensure the server is running before the client.
 ClassNotFoundException	Compile all classes again.
 Port already in use	Change port in both Server and Client.
 SecurityException	Either remove security manager or configure policy file.
-✅ Requirements Checklist
+
+Requirements Checklist
 Remote interface with ≥2 methods (actually 5 methods)
 
 Implementation on server side
