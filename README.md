@@ -15,6 +15,7 @@ To understand the basics of **Remote Method Invocation (RMI)** by building a sim
 - Java Standard Edition (JDK 8+)
 
 ## 📁 Project Structure
+
 RMI-TemperatureConverter/
 ├── Source Packages/
 │   ├── TemperatureConverter.java (Remote Interface)
