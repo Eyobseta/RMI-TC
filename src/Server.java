@@ -13,15 +13,9 @@ import java.rmi.registry.Registry;
 public class Server {
     public static void main(String[] args) {
         try {
-            // Create remote object
-            TemperatureConverterImpl obj = new TemperatureConverterImpl();
-
-            // Start RMI registry on port 1099
+            TemperatureConverterImpl converter = new TemperatureConverterImpl();
             Registry registry = LocateRegistry.createRegistry(1099);
-
-            // Bind object with a name
-            registry.rebind("TemperatureService", obj);
-
+            registry.rebind("TemperatureService", converter);
             System.out.println("Temperature Converter Server is running...");
             System.out.println("Registry bound at port 1099");
         } catch (Exception e) {

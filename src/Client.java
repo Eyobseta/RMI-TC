@@ -13,23 +13,23 @@ import java.rmi.registry.Registry;
 public class Client {
     public static void main(String[] args) {
         try {
-            // Connect to registry on localhost, port 1099
             Registry registry = LocateRegistry.getRegistry("localhost", 1099);
-
-            // Lookup the remote object
             TemperatureConverter converter = (TemperatureConverter) registry.lookup("TemperatureService");
 
-            // Test data
+            // Temperature conversions
             double celsius = 25.0;
             double fahrenheit = 77.0;
 
-            // Invoke remote methods
             double resultF = converter.celsiusToFahrenheit(celsius);
             double resultC = converter.fahrenheitToCelsius(fahrenheit);
 
-            // Display results (Feature 5)
             System.out.printf("%.2f°C = %.2f°F%n", celsius, resultF);
             System.out.printf("%.2f°F = %.2f°C%n", fahrenheit, resultC);
+
+            // Greeting message (third method)
+            String greeting = converter.getGreeting("Student");
+            System.out.println(greeting);
+
         } catch (Exception e) {
             System.err.println("Client error: " + e.getMessage());
             e.printStackTrace();

@@ -25,4 +25,9 @@ public class TemperatureConverterImpl extends UnicastRemoteObject implements Tem
     public double fahrenheitToCelsius(double fahrenheit) throws RemoteException {
         return (fahrenheit - 32) * 5.0 / 9.0;
     }
+
+    @Override
+    public String getGreeting(String name) throws RemoteException {
+        return "Hello " + name + ", welcome to the Temperature Converter!";
+    }
 }
