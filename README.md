@@ -3,20 +3,6 @@
 ## 📌 Objective
 To understand the basics of **Remote Method Invocation (RMI)** by building a simple client-server application where the client invokes methods on a remote server.
 
-## 👥 Group Members (Group 6)
-|No.|         Name               |    ID Number  | Section |
-|---|----------------------------|---------------|         |
-| 1 | Gebretnsae Weldegewergs    | Ugr/188168/16 |    2    |
-| 2 | Shshay Beyene              | Ugr/188678/16 |    2    |
-| 3 | Eyob Seta                  | ugr/188083/16 |    1    |
-| 4 | Daniel Tekle               | ugr/187996/16 |    1    |
-| 5 | Dawit Fisha                | ugr/188000/16 |    1    |
-| 6 | Aklilu G.kidan             | ugr/187844/16 |    1    |
-| 7 | Samuel Gebreslasie         | ugr/189955/16 |    2    |
-
-**Submitted to:** Hailemariam G/abher 
-**Date of Submission:** 21/04/2026 G.C.
-
 ## 🎯 Features
 - Convert between **Celsius ↔ Fahrenheit**
 - Convert between **Celsius ↔ Kelvin** (extra)
