@@ -8,11 +8,24 @@
  * @author eyob
  */
 
+/*
+ * Remote interface for Temperature Converter RMI service.
+ * Provides temperature conversions and a greeting message.
+ */
+
 import java.rmi.Remote;
 import java.rmi.RemoteException;
 
 public interface TemperatureConverter extends Remote {
+    
+    // Basic conversions
     double celsiusToFahrenheit(double celsius) throws RemoteException;
     double fahrenheitToCelsius(double fahrenheit) throws RemoteException;
-    String getGreeting(String name) throws RemoteException;  
+    
+    // Extra conversions (to impress)
+    double celsiusToKelvin(double celsius) throws RemoteException;
+    double kelvinToCelsius(double kelvin) throws RemoteException;
+    
+    // Greeting message (third method as required)
+    String getGreeting(String name) throws RemoteException;
 }

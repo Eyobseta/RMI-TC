@@ -7,6 +7,11 @@
  *
  * @author eyob
  */
+
+/*
+ * Server-side implementation of the TemperatureConverter remote interface.
+ */
+
 import java.rmi.RemoteException;
 import java.rmi.server.UnicastRemoteObject;
 
@@ -27,7 +32,17 @@ public class TemperatureConverterImpl extends UnicastRemoteObject implements Tem
     }
 
     @Override
+    public double celsiusToKelvin(double celsius) throws RemoteException {
+        return celsius + 273.15;
+    }
+
+    @Override
+    public double kelvinToCelsius(double kelvin) throws RemoteException {
+        return kelvin - 273.15;
+    }
+
+    @Override
     public String getGreeting(String name) throws RemoteException {
-        return "Hello " + name + ", welcome to the Temperature Converter!";
+        return "Hello " + name + ", welcome to the Enhanced Temperature Converter!";
     }
 }
